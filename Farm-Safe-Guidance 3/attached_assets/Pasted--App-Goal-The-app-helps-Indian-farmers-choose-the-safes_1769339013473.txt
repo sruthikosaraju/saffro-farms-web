@@ -1,0 +1,132 @@
+✅ App Goal
+
+The app helps Indian farmers choose the safest crop + sowing date based on AQI pollution (PM2.5 + O3) and weather forecast.
+
+✅ UI Layout (Mobile-first)
+
+Top Section
+
+Title: 🌾 AgriShield AI
+
+Subtitle: “AQI + Weather → Crop Yield Risk → Sowing Recommendation”
+
+Inputs (left or top)
+
+District/Taluka input (text box, example: Ludhiana)
+
+Soil type dropdown: Loamy / Sandy / Clay / Black
+
+Crop dropdown: Wheat / Rice / Pulses / Millets
+
+Language dropdown: English / हिंदी / తెలుగు / தமிழ்
+
+Button: “Analyze Risk”
+
+✅ Core Panels to Show (after Analyze)
+
+Live AQI + Weather Dashboard (demo data allowed)
+
+AQI value + risk category
+
+PM2.5 + O3 values
+
+Temperature + rainfall forecast
+
+7-Day AQI Trend Graph
+
+line chart of predicted AQI for next 7 days
+
+Pollution Source Breakdown
+
+simple bar chart or pie chart:
+
+Stubble
+
+Vehicles
+
+Industry
+
+Dust
+
+Yield Impact Predictor (simple ML simulation okay)
+
+output: “Predicted Yield Loss: 18%”
+
+risk badge: Low / Moderate / High
+
+✅ Key Unique Features (Must Include)
+⭐ 1) Pollution Spike Shield Mode (Unique)
+
+Detect if AQI will cross 300 in the next 7 days
+
+If spike detected, show alert:
+
+“Spike expected on <day>”
+
+“Delay sowing by X days”
+
+“Loss avoided ~Y%”
+
+Highlight safe sowing window dates
+
+⭐ 2) 1-Tap Voice Advisory (Regional Language)
+
+Add a “🔊 Play Voice Advisory” button
+
+Use text-to-speech in Python (gTTS) to generate an audio summary
+
+The voice message should be short, farmer-style:
+
+“AQI high. Avoid wheat this week. Sow bajra after 5 days.”
+
+⭐ 3) Offline Farmer Card + WhatsApp-Style Advisory (Combined)
+
+Generate a clean “Farmer Card” summary box that looks like WhatsApp message format:
+
+District
+
+AQI + Risk
+
+Crop chosen
+
+Suggested crop + sowing window
+
+Predicted loss %
+
+Provide buttons:
+
+“Download Farmer Card (PNG or PDF)”
+
+“Download Advisory Text (TXT)”
+
+✅ Recommendation Logic (simple rules)
+
+If AQI >= 300:
+
+Recommend millets/pulses
+
+Avoid wheat
+
+Suggest delay sowing 5–7 days
+
+If AQI 200–299:
+
+Recommend tolerant crop/variety
+
+Suggest monitoring sowing window
+
+If AQI < 200:
+
+Sowing window open ✅
+
+✅ Extra Requirements
+
+Clean modern UI with cards
+
+Runs without paid API keys (use demo data if API missing)
+
+Must be fully runnable in Replit
+
+Include requirements.txt
+
+Include clear comments in code
